@@ -3,7 +3,7 @@
 * git
 
 #### Get trac_ik repository
-The link of trac_ik repository is ``` https://bitbucket.org/traclabs/trac_ik.git ```
+The link of trac_ik repository is https://bitbucket.org/traclabs/trac_ik.git
 * run ``` git clone https://bitbucket.org/traclabs/trac_ik.git ``` to clone the repository to your current workspace
 * auto-fix the dependecies by running ``` rosdep install --from-paths src --ignore-src --rosdistro indigo -y ```
 
@@ -80,4 +80,4 @@ The prototype is ``` int TRAC_IK::TRAC_IK::CartToJnt(KDL::JntArray &nominal, KDL
 * ``` result ``` holds the result of IK
 
 ### Samples
-For more details pleased see the sample for baxter: https://github.com/ekuri/baxter_end_effector_control/blob/master/src/trac_ik_test.cpp
+For more details pleased see the [sample](https://github.com/ekuri/baxter_end_effector_control/blob/master/src/trac_ik_test.cpp) for baxter.
