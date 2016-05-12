@@ -80,4 +80,4 @@ The prototype is ``` int TRAC_IK::TRAC_IK::CartToJnt(KDL::JntArray &nominal, KDL
 * ``` result ``` holds the result of IK
 
 ### Samples
-For more details pleased see the [sample](https://github.com/ekuri/baxter_end_effector_control/blob/master/src/trac_ik_test.cpp) for baxter.
+For more details pleased see the [sample](https://github.com/ekuri/baxter_end_effector_control/blob/master/src/end_effector_trac_ik_solver.cpp) for baxter.
